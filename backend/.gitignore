@@ -1,3 +1,5 @@
 local_run.sh
 local_setup.sh
 .venv
+.env
+__pycache__
